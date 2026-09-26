@@ -15,7 +15,7 @@ function validate(v) {
   return e;
 }
 
-export default function InquiryForm({ compact = false }) {
+export default function InquiryForm({ compact = false, title, intro, headingLevel: H = 'h2' }) {
   const [values, setValues] = useState(initial);
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
@@ -82,7 +82,16 @@ export default function InquiryForm({ compact = false }) {
     </div>
   );
 
+  const heading = title && (
+    <div className="form__head">
+      <H>{title}</H>
+      {intro && <p>{intro}</p>}
+    </div>
+  );
+
   return (
+    <>
+      {heading}
     <form className={`form ${compact ? 'form--compact' : ''}`} onSubmit={onSubmit} noValidate id="inquiry" aria-label="Inquiry form">
       <div className="form__row">
         {field('name', 'Full name *', { type: 'text', autoComplete: 'name', placeholder: 'Your name' })}
@@ -161,5 +170,6 @@ export default function InquiryForm({ compact = false }) {
       </button>
       <p className="form__note">We reply within 24 hours. Your details are used only to respond to your inquiry.</p>
     </form>
+    </>
   );
 }

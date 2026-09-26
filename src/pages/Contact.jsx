@@ -27,8 +27,7 @@ export default function Contact() {
       <section className="section">
         <div className="container contact">
           <Reveal className="panel contact__form">
-            <h2>Send an inquiry</h2>
-            <InquiryForm />
+            <InquiryForm title="Send an inquiry" />
           </Reveal>
 
           <Reveal delay={100} className="contact__info">

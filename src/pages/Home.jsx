@@ -194,9 +194,7 @@ export default function Home() {
           </div>
           <Reveal className="split__form">
             <div className="panel">
-              <h3>Quick inquiry</h3>
-              <p>Tell us what you need. No sales pressure.</p>
-              <InquiryForm compact />
+              <InquiryForm compact title="Quick inquiry" intro="Tell us what you need. No sales pressure." headingLevel="h3" />
             </div>
           </Reveal>
         </div>
