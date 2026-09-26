@@ -1,0 +1,9 @@
+{
+  "name": "Ansh TechnoServices",
+  "short_name": "Ansh Techno",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f24",
+  "theme_color": "#0a0f24",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

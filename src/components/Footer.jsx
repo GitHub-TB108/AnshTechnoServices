@@ -1,0 +1,66 @@
+import { Link } from 'react-router-dom';
+import Icon from './Icon.jsx';
+import Logo from './Logo.jsx';
+import { site, fullAddress, services } from '../data/site.js';
+
+export default function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="footer">
+      <div className="container footer__grid">
+        <div className="footer__about">
+          <Link to="/" className="brand" aria-label="Ansh TechnoServices – home">
+            <Logo size={40} />
+            <span className="brand__text">
+              Ansh <b>TechnoServices</b>
+            </span>
+          </Link>
+          <p>Websites, software and digital marketing for growing businesses in Pune and across India.</p>
+          <address className="footer__addr">
+            <Icon name="pin" size={18} />
+            <span>{fullAddress}</span>
+          </address>
+        </div>
+
+        <nav aria-label="Services">
+          <h3>Services</h3>
+          <ul>
+            {services.map((s) => (
+              <li key={s.slug}>
+                <Link to={`/services#${s.slug}`}>{s.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Company">
+          <h3>Company</h3>
+          <ul>
+            <li><Link to="/about">About us</Link></li>
+            <li><Link to="/products">Products</Link></li>
+            <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/contact#inquiry">Request a quote</Link></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3>Visit or write to us</h3>
+          <ul className="footer__contact">
+            <li><Icon name="clock" size={18} /> {site.hours}</li>
+            {site.phone && (
+              <li><Icon name="call" size={18} /> <a href={`tel:${site.phone}`}>{site.phone}</a></li>
+            )}
+            {site.email && (
+              <li><Icon name="mail" size={18} /> <a href={`mailto:${site.email}`}>{site.email}</a></li>
+            )}
+          </ul>
+          <Link to="/contact" className="btn btn--ghost btn--sm">Send an inquiry</Link>
+        </div>
+      </div>
+      <div className="container footer__base">
+        <span>© {year} {site.name}. All rights reserved.</span>
+        <span>{site.domain}</span>
+      </div>
+    </footer>
+  );
+}

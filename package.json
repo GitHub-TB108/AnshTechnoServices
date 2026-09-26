@@ -1,0 +1,32 @@
+{
+  "name": "ansh-technoservices",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ansh TechnoServices – website, software and digital marketing company, Wagholi, Pune.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,api \"vite\" \"node server/dev.js\"",
+    "dev:web": "vite",
+    "dev:api": "node server/dev.js",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "og": "node scripts/make-og.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodemailer": "^10.0.10",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router-dom": "^7.18.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.1.1",
+    "concurrently": "^10.0.5",
+    "dotenv": "^18.0.4",
+    "express": "^5.2.1",
+    "sharp": "^0.35.4",
+    "vite": "^8.3.1"
+  }
+}
