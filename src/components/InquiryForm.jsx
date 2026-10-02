@@ -113,7 +113,7 @@ export default function InquiryForm({ compact = false, title, intro, headingLeve
             {services.map((s) => (
               <option key={s.slug} value={s.title}>{s.title}</option>
             ))}
-            <option value="Ready-made business software">Ready-made business software</option>
+            <option value="Business software (work in progress)">Business software (work in progress)</option>
             <option value="Something else">Something else</option>
           </select>
           {errors.service && <p className="field__err" id="e-service">{errors.service}</p>}

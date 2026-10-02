@@ -14,8 +14,8 @@ export default function Products() {
     <>
       <PageHero
         eyebrow="Products"
-        title={<>Business software <span className="grad">built for your industry</span></>}
-        text="Ready to deploy, easy to learn and tailored to the way you work. Choose your industry to see what fits."
+        title={<>Business software <span className="grad">in the making</span></>}
+        text="Our industry products are a work in progress. Browse what we are building, and tell us what you need so we can shape it around your business."
       />
 
       <section className="section">
@@ -48,7 +48,7 @@ export default function Products() {
                     ))}
                   </ul>
                   <Link to="/contact#inquiry" className="link-arrow">
-                    Request a demo <Icon name="arrow" size={18} />
+                    Notify me at launch <Icon name="arrow" size={18} />
                   </Link>
                 </div>
               </article>

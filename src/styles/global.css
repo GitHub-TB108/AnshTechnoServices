@@ -368,3 +368,8 @@ address { font-style: normal; }
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Work-in-progress badge on product art */
+.wip { position: absolute; left: 14px; top: 14px; z-index: 1; display: inline-flex; align-items: center; gap: 0.45rem; font: 700 0.72rem/1 var(--font-body); letter-spacing: 0.06em; text-transform: uppercase; color: #3a2a00; background: var(--amber); padding: 0.4rem 0.7rem; border-radius: 999px; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.4); }
+.wip__dot { width: 7px; height: 7px; border-radius: 50%; background: #3a2a00; animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.25; } }

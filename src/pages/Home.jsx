@@ -155,9 +155,9 @@ export default function Home() {
       <section className="section" aria-labelledby="products-h">
         <div className="container">
           <SectionHead
-            eyebrow="Ready-made software"
-            title={<span id="products-h">Industry software you can start using this week</span>}
-            text="Proven products for billing, education, hospitality and trade, customised to your workflow."
+            eyebrow="Work in progress"
+            title={<span id="products-h">Industry software, coming soon</span>}
+            text="We are building software for billing, education, hospitality and trade. These products are a work in progress, so tell us what you need and we will keep you posted."
           />
           <div className="grid grid--3">
             {products.slice(0, 3).map((p, i) => (

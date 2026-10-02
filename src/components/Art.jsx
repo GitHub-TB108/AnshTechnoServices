@@ -145,6 +145,7 @@ export function ProductArt({ hue = 240, icon }) {
         <path d="M38 100c14-4 18-22 32-20s16 12 30 0 20-16 40-14" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" opacity=".85" />
         <rect x="150" y="60" width="66" height="56" rx="10" fill="#fff" opacity=".24" />
       </svg>
+      <span className="wip"><span className="wip__dot" /> Work in progress</span>
       <span className="productart__icon"><Icon name={icon} size={30} /></span>
     </div>
   );

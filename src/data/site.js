@@ -161,7 +161,7 @@ export const stats = [
   { value: 24, suffix: 'h', label: 'Reply to every inquiry' },
   { value: 6, suffix: '', label: 'Core services under one roof' },
   { value: 100, suffix: '%', label: 'Source-code ownership is yours' },
-  { value: 6, suffix: '', label: 'Ready-made industry products' },
+  { value: 6, suffix: '', label: 'Industry software products in progress' },
 ];
 
 export const whyUs = [
@@ -198,8 +198,8 @@ export const faqs = [
     a: 'Every project includes a free support window after go-live. After that you can choose an affordable annual maintenance plan covering updates, backups, security and small changes.',
   },
   {
-    q: 'Can you customise your ready-made software for my business?',
-    a: 'Absolutely. Our industry products are a strong starting point, and we tailor fields, reports, invoice formats and integrations so they match how you work.',
+    q: 'When will your industry software be available?',
+    a: 'Our billing, school, hotel, jewellery and trade software products are a work in progress. Send us an inquiry to be notified at launch, or to have something similar built for you now as custom software.',
   },
 ];
 
@@ -218,9 +218,9 @@ export const routes = {
     priority: '0.9',
   },
   '/products': {
-    title: 'Business Software – Billing, School, Hotel & Jewellery Management | Ansh TechnoServices',
+    title: 'Business Software Coming Soon – Billing, School, Hotel & Jewellery | Ansh TechnoServices',
     description:
-      'Ready-to-use, customisable business software: retail billing POS, school and college ERP, hotel and restaurant management, jewellery and mill software from Ansh TechnoServices.',
+      'Work in progress: business software for retail billing, school and college management, hotels and restaurants, jewellery and mills from Ansh TechnoServices. Ask to be notified at launch.',
     priority: '0.9',
   },
   '/about': {
