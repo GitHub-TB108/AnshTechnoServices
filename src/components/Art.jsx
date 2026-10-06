@@ -26,14 +26,14 @@ export function HeroArt() {
           <circle cx="72" cy="61" r="5" fill="#ffb545" />
           <circle cx="90" cy="61" r="5" fill="#3ddc97" />
           <rect x="120" y="53" width="220" height="16" rx="8" fill="#0d1330" />
-          <text x="132" y="65" fontSize="10" fill="#7d89c6" fontFamily="Inter, sans-serif">anshtechno.in</text>
+          <text x="132" y="65" fontSize="10" fill="#7d89c6" fontFamily="Inter, sans-serif">atbsoftware.in</text>
 
           {/* code lines */}
           <g fontFamily="ui-monospace, Menlo, Consolas, monospace" fontSize="12">
             <text x="54" y="112" fill="#7d89c6">const</text>
             <text x="98" y="112" fill="#22d3ee">growth</text>
             <text x="150" y="112" fill="#e8ecff">= await</text>
-            <text x="212" y="112" fill="#ffb545">ansh</text>
+            <text x="212" y="112" fill="#ffb545">atb</text>
             <text x="244" y="112" fill="#e8ecff">.build(idea);</text>
             <text x="54" y="136" fill="#7d89c6">deploy</text>
             <text x="100" y="136" fill="#e8ecff">(growth,</text>

@@ -34,10 +34,10 @@ export default function Header() {
   return (
     <header className={`header ${scrolled ? 'is-scrolled' : ''} ${open ? 'is-open' : ''}`}>
       <div className="container header__bar">
-        <Link to="/" className="brand" aria-label="Ansh TechnoServices – home">
+        <Link to="/" className="brand" aria-label="ATB Software – home">
           <Logo />
           <span className="brand__text">
-            Ansh <b>TechnoServices</b>
+            ATB <b>Software</b>
           </span>
         </Link>
 

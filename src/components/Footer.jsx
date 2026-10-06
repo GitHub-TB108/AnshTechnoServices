@@ -9,10 +9,10 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__about">
-          <Link to="/" className="brand" aria-label="Ansh TechnoServices – home">
+          <Link to="/" className="brand" aria-label="ATB Software – home">
             <Logo size={40} />
             <span className="brand__text">
-              Ansh <b>TechnoServices</b>
+              ATB <b>Software</b>
             </span>
           </Link>
           <p>Websites, software and digital marketing for growing businesses in Pune and across India.</p>

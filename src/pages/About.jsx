@@ -19,7 +19,7 @@ export default function About() {
       <PageHero
         eyebrow="About us"
         title={<>A Pune studio that treats your <span className="grad">business like our own</span></>}
-        text="Ansh TechnoServices helps shops, schools, clinics, hotels and growing companies get online and work smarter."
+        text="ATB Software helps shops, schools, clinics, hotels and growing companies get online and work smarter."
       />
 
       <section className="section">
@@ -31,7 +31,7 @@ export default function About() {
             <span className="eyebrow">Our story</span>
             <h2>Technology should feel simple, not intimidating</h2>
             <p>
-              We started Ansh TechnoServices with one belief: small and mid-sized businesses deserve the same quality of
+              We started ATB Software with one belief: small and mid-sized businesses deserve the same quality of
               digital tools as big brands, without enterprise price tags or jargon.
             </p>
             <p>
@@ -65,7 +65,7 @@ export default function About() {
 
       <section className="section">
         <div className="container">
-          <SectionHead eyebrow="Why clients choose us" title="The Ansh difference" />
+          <SectionHead eyebrow="Why clients choose us" title="The ATB difference" />
           <div className="grid grid--4">
             {whyUs.map((w, i) => (
               <Reveal key={w.title} delay={i * 80}>

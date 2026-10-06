@@ -2,10 +2,10 @@
 // Edit here and every page, the sitemap and the structured data update on the next build.
 
 export const site = {
-  name: 'Ansh TechnoServices',
-  short: 'Ansh Techno',
-  domain: 'anshtechno.in',
-  url: 'https://anshtechno.in',
+  name: 'ATB Software',
+  short: 'ATB Software',
+  domain: 'atbsoftware.in',
+  url: 'https://atbsoftware.in',
   tagline: 'Websites, software & growth for ambitious businesses',
   // Leave phone / email empty until you want them shown publicly.
   phone: '',
@@ -94,8 +94,8 @@ export const productCategories = ['All', 'Retail', 'Education', 'Hospitality', '
 
 export const products = [
   {
-    slug: 'ansh-bill',
-    name: 'AnshBill POS',
+    slug: 'atb-bill',
+    name: 'ATBBill POS',
     category: 'Retail',
     hue: 240,
     icon: 'receipt',
@@ -103,8 +103,8 @@ export const products = [
     features: ['GST & thermal billing', 'Barcode & batch tracking', 'Multi-branch reports'],
   },
   {
-    slug: 'ansh-campus',
-    name: 'AnshCampus',
+    slug: 'atb-campus',
+    name: 'ATBCampus',
     category: 'Education',
     hue: 190,
     icon: 'cap',
@@ -112,8 +112,8 @@ export const products = [
     features: ['Fee & receipt automation', 'Attendance & results', 'Parent app & SMS'],
   },
   {
-    slug: 'ansh-drive',
-    name: 'AnshDrive',
+    slug: 'atb-drive',
+    name: 'ATBDrive',
     category: 'Education',
     hue: 160,
     icon: 'wheel',
@@ -121,8 +121,8 @@ export const products = [
     features: ['Batch scheduling', 'Licence & test tracking', 'Payment reminders'],
   },
   {
-    slug: 'ansh-stay',
-    name: 'AnshStay',
+    slug: 'atb-stay',
+    name: 'ATBStay',
     category: 'Hospitality',
     hue: 30,
     icon: 'bed',
@@ -130,8 +130,8 @@ export const products = [
     features: ['Room & table management', 'KOT & kitchen display', 'Online booking widget'],
   },
   {
-    slug: 'ansh-jewel',
-    name: 'AnshJewel',
+    slug: 'atb-jewel',
+    name: 'ATBJewel',
     category: 'Retail',
     hue: 45,
     icon: 'gem',
@@ -139,8 +139,8 @@ export const products = [
     features: ['Live metal rates', 'Old-gold exchange', 'Hallmark & tag printing'],
   },
   {
-    slug: 'ansh-mill',
-    name: 'AnshMill & Trade',
+    slug: 'atb-mill',
+    name: 'ATBMill & Trade',
     category: 'Trade',
     hue: 280,
     icon: 'factory',
@@ -172,7 +172,7 @@ export const whyUs = [
 ];
 
 export const techStack = [
-  'React', 'Node.js', 'Next.js', 'Python', 'PHP / Laravel', 'Flutter', 'MySQL', 'MongoDB', 'PostgreSQL',
+  'React', 'Node.js', 'Next.js', 'Python', 'Java', 'Angular.js', 'MySQL', 'MongoDB', 'PostgreSQL',
   'AWS', 'Vercel', 'WordPress', 'Shopify', 'Figma', 'Google Analytics',
 ];
 
@@ -206,31 +206,31 @@ export const faqs = [
 // Per-route SEO metadata. Used for prerendering <head>, the sitemap and client-side title updates.
 export const routes = {
   '/': {
-    title: 'Ansh TechnoServices – Website, Software & Digital Marketing Company in Wagholi, Pune',
+    title: 'ATB Software – Website, Software & Digital Marketing Company in Wagholi, Pune',
     description:
-      'Ansh TechnoServices builds fast websites, e-commerce stores, custom software, mobile apps and SEO campaigns for businesses in Wagholi, Pune and across India. Get a free quote in 24 hours.',
+      'ATB Software builds fast websites, e-commerce stores, custom software, mobile apps and SEO campaigns for businesses in Wagholi, Pune and across India. Get a free quote in 24 hours.',
     priority: '1.0',
   },
   '/services': {
-    title: 'IT Services in Pune – Web Design, E-commerce, Apps & SEO | Ansh TechnoServices',
+    title: 'IT Services in Pune – Web Design, E-commerce, Apps & SEO | ATB Software',
     description:
       'Website design, e-commerce development, custom software, mobile apps, digital marketing and branding from a Pune-based team. See how we can grow your business online.',
     priority: '0.9',
   },
   '/products': {
-    title: 'Business Software Coming Soon – Billing, School, Hotel & Jewellery | Ansh TechnoServices',
+    title: 'Business Software Coming Soon – Billing, School, Hotel & Jewellery | ATB Software',
     description:
-      'Work in progress: business software for retail billing, school and college management, hotels and restaurants, jewellery and mills from Ansh TechnoServices. Ask to be notified at launch.',
+      'Work in progress: business software for retail billing, school and college management, hotels and restaurants, jewellery and mills from ATB Software. Ask to be notified at launch.',
     priority: '0.9',
   },
   '/about': {
-    title: 'About Ansh TechnoServices – Software Company in Wagholi, Pune',
+    title: 'About ATB Software – Software Company in Wagholi, Pune',
     description:
-      'Meet Ansh TechnoServices, a Pune software and digital marketing studio focused on honest pricing, fast delivery and long-term support for growing businesses.',
+      'Meet ATB Software, a Pune software and digital marketing studio focused on honest pricing, fast delivery and long-term support for growing businesses.',
     priority: '0.7',
   },
   '/contact': {
-    title: 'Contact Ansh TechnoServices – Get a Free Quote | Ivy Estate, Wagholi, Pune',
+    title: 'Contact ATB Software – Get a Free Quote | Ivy Estate, Wagholi, Pune',
     description:
       'Tell us about your project and get a free quote within 24 hours. Visit us at Ivy Estate, Wagholi, Pune 412207 or send an inquiry online.',
     priority: '0.8',
@@ -238,6 +238,6 @@ export const routes = {
 };
 
 export const notFoundMeta = {
-  title: 'Page not found | Ansh TechnoServices',
+  title: 'Page not found | ATB Software',
   description: 'The page you are looking for does not exist.',
 };

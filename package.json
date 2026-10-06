@@ -1,8 +1,8 @@
 {
-  "name": "ansh-technoservices",
+  "name": "atb-software",
   "version": "1.0.0",
   "private": true,
-  "description": "Ansh TechnoServices – website, software and digital marketing company, Wagholi, Pune.",
+  "description": "ATB Software – website, software and digital marketing company, Wagholi, Pune.",
   "type": "module",
   "scripts": {
     "dev": "concurrently -k -n web,api \"vite\" \"node server/dev.js\"",

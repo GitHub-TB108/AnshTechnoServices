@@ -64,7 +64,7 @@ export default async function handler(req, res) {
   }
 
   const from = process.env.MAIL_FROM || process.env.SMTP_USER;
-  const to = process.env.MAIL_TO || 'sambhaji.bahir@gmail.com';
+  const to = process.env.MAIL_TO || 'support@atbsoftware.in';
 
   const rows = [
     ['Name', d.name],
@@ -89,14 +89,14 @@ export default async function handler(req, res) {
         .join('')}
     </table>
     <div style="padding:20px 24px;color:#1b2140;font-size:15px;line-height:1.6;white-space:pre-wrap">${esc(d.message)}</div>
-    <div style="padding:14px 24px;background:#f6f7fb;color:#6b7394;font-size:12px">Sent from anshtechno.in · Reply directly to respond to ${esc(d.name)}.</div>
+    <div style="padding:14px 24px;background:#f6f7fb;color:#6b7394;font-size:12px">Sent from atbsoftware.in · Reply directly to respond to ${esc(d.name)}.</div>
   </div>`;
 
-  const text = `${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\n${d.message}\n\n— anshtechno.in`;
+  const text = `${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\n${d.message}\n\n— atbsoftware.in`;
 
   try {
     await getTransporter().sendMail({
-      from: `"Ansh TechnoServices Website" <${from}>`,
+      from: `"ATB Software Website" <${from}>`,
       to,
       replyTo: `"${oneLine(d.name).replace(/["<>]/g, '')}" <${d.email}>`,
       subject: `New inquiry: ${oneLine(d.service)} – ${oneLine(d.name)}`,

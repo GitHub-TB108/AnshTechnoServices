@@ -109,7 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="stats" aria-label="Ansh TechnoServices at a glance">
+      <section className="stats" aria-label="ATB Software at a glance">
         <div className="container stats__grid">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 80} className="stat">
@@ -123,7 +123,7 @@ export default function Home() {
       <section className="section" aria-labelledby="why-h">
         <div className="container">
           <SectionHead
-            eyebrow="Why Ansh"
+            eyebrow="Why ATB"
             title={<span id="why-h">Small-team care, big-studio quality</span>}
             text="We keep things simple: clear scope, fast delivery, and software that is a pleasure to use."
           />

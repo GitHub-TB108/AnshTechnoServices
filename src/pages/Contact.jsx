@@ -70,7 +70,7 @@ export default function Contact() {
             )}
             <div className="map">
               <iframe
-                title="Map showing Ansh TechnoServices at Ivy Estate, Wagholi, Pune"
+                title="Map showing ATB Software at Ivy Estate, Wagholi, Pune"
                 src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
