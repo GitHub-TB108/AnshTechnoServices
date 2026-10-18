@@ -37,7 +37,7 @@ export default function Products() {
           <div className="grid grid--3" aria-live="polite">
             {shown.map((p) => (
               <article className="pcard pcard--pop" key={p.slug} id={p.slug}>
-                <ProductArt hue={p.hue} icon={p.icon} />
+                <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} />
                 <div className="pcard__body">
                   <span className="tag">{p.category}</span>
                   <h2>{p.name}</h2>
@@ -47,9 +47,15 @@ export default function Products() {
                       <li key={f}><Icon name="check" size={16} strokeWidth={2.4} /> {f}</li>
                     ))}
                   </ul>
-                  <Link to="/contact#inquiry" className="link-arrow">
-                    Notify me at launch <Icon name="arrow" size={18} />
-                  </Link>
+                  {p.url ? (
+                    <a href={p.url} target="_blank" rel="noopener noreferrer" className="link-arrow">
+                      Try live demo <Icon name="external" size={18} />
+                    </a>
+                  ) : (
+                    <Link to="/contact#inquiry" className="link-arrow">
+                      Notify me at launch <Icon name="arrow" size={18} />
+                    </Link>
+                  )}
                 </div>
               </article>
             ))}

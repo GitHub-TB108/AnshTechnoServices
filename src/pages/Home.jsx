@@ -163,11 +163,16 @@ export default function Home() {
             {products.slice(0, 3).map((p, i) => (
               <Reveal key={p.slug} delay={i * 80}>
                 <article className="pcard">
-                  <ProductArt hue={p.hue} icon={p.icon} />
+                  <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} />
                   <div className="pcard__body">
                     <span className="tag">{p.category}</span>
                     <h3>{p.name}</h3>
                     <p>{p.blurb}</p>
+                    {p.url && (
+                      <a href={p.url} target="_blank" rel="noopener noreferrer" className="link-arrow">
+                        Try live demo <Icon name="external" size={18} />
+                      </a>
+                    )}
                   </div>
                 </article>
               </Reveal>

@@ -101,6 +101,19 @@ export const products = [
     icon: 'receipt',
     blurb: 'Retail billing with GST invoices, barcode scanning, stock alerts and daily sales reports.',
     features: ['GST & thermal billing', 'Barcode & batch tracking', 'Multi-branch reports'],
+    status: 'Live Demo',
+    url: 'https://atbill-pos-v1.vercel.app/',
+  },
+  {
+    slug: 'atb-ecommerce-lite',
+    name: 'E-commerce Lite',
+    category: 'Retail',
+    hue: 215,
+    icon: 'cart',
+    blurb: 'Online stores with secure payments, inventory sync and shipping built in.',
+    features: ['UPI, card & wallet checkout', 'GST invoices', 'Courier integrations & inventory'],
+    status: 'Live Demo',
+    url: 'https://atb-ecommerce-lite.vercel.app/',
   },
   {
     slug: 'atb-campus',
@@ -161,7 +174,7 @@ export const stats = [
   { value: 24, suffix: 'h', label: 'Reply to every inquiry' },
   { value: 6, suffix: '', label: 'Core services under one roof' },
   { value: 100, suffix: '%', label: 'Source-code ownership is yours' },
-  { value: 6, suffix: '', label: 'Industry software products in progress' },
+  { value: 7, suffix: '', label: 'Industry software products in progress' },
 ];
 
 export const whyUs = [
