@@ -10,7 +10,7 @@ export const site = {
   // Leave phone / email empty until you want them shown publicly.
   phone: '',
   whatsapp: '', // digits only with country code, e.g. 919876543210
-  email: '',
+  email: 'support@atbsoftware.in',
   address: {
     line1: 'Ivy Estate, Wagholi',
     city: 'Pune',

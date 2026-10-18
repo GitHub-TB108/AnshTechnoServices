@@ -20,6 +20,12 @@ export default function Footer() {
             <Icon name="pin" size={18} />
             <span>{fullAddress}</span>
           </address>
+          {site.email && (
+            <div className="footer__addr" style={{ marginTop: '0.5rem' }}>
+              <Icon name="mail" size={18} />
+              <a href={`mailto:${site.email}`}>{site.email}</a>
+            </div>
+          )}
         </div>
 
         <nav aria-label="Services">
