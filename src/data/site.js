@@ -248,6 +248,12 @@ export const routes = {
       'Tell us about your project and get a free quote within 24 hours. Visit us at Ivy Estate, Wagholi, Pune 412207 or send an inquiry online.',
     priority: '0.8',
   },
+  '/review': {
+    title: 'Review ATB Software – Share Your Experience on Google',
+    description:
+      'Thank you for partnering with ATB Software in Wagholi, Pune. Copy our ready SEO review draft or write your own to review us on Google.',
+    priority: '0.7',
+  },
 };
 
 export const notFoundMeta = {

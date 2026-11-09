@@ -8,6 +8,7 @@ import Services from './pages/Services.jsx';
 import Products from './pages/Products.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
+import Review from './pages/Review.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { routes, notFoundMeta } from './data/site.js';
 
@@ -17,6 +18,8 @@ const pages = {
   '/products': Products,
   '/about': About,
   '/contact': Contact,
+  '/review': Review,
+  '/reviews': Review,
 };
 
 // Scroll to top on navigation, or to the #anchor when there is one.

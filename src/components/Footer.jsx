@@ -46,6 +46,7 @@ export default function Footer() {
             <li><Link to="/products">Products</Link></li>
             <li><Link to="/contact">Contact</Link></li>
             <li><Link to="/contact#inquiry">Request a quote</Link></li>
+            <li><Link to="/review">Leave a review</Link></li>
           </ul>
         </nav>
 
