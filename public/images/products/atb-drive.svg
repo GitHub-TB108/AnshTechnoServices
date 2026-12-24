@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#f0fdf4"/>
+  <rect width="640" height="42" fill="#065f46"/>
+  <text x="20" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#fff">ATBDrive · Driving School Manager</text>
+  <rect x="20" y="60" width="290" height="280" rx="12" fill="#fff" stroke="#bbf7d0"/>
+  <text x="38" y="86" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#065f46">Morning Batch Schedule</text>
+  <g font-family="Inter, sans-serif" font-size="10.5">
+    <rect x="38" y="104" width="254" height="58" rx="8" fill="#dcfce7"/><text x="50" y="124" font-weight="700" fill="#065f46">07:00 AM · Swift Dzire #1</text><text x="50" y="144" fill="#15803d">Learner: Rohan K · Day 8/15</text>
+    <rect x="38" y="174" width="254" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/><text x="50" y="194" font-weight="700" fill="#0f172a">08:00 AM · Baleno #2</text><text x="50" y="214" fill="#64748b">Learner: Sneha P · RTO Test Ready</text>
+    <rect x="38" y="244" width="254" height="58" rx="8" fill="#dcfce7"/><text x="50" y="264" font-weight="700" fill="#065f46">09:00 AM · WagonR #3</text><text x="50" y="284" fill="#15803d">Learner: Amit S · LLR Approved</text>
+  </g>
+  <rect x="328" y="60" width="292" height="280" rx="12" fill="#fff" stroke="#bbf7d0"/>
+  <text x="348" y="86" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#065f46">Licence &amp; Fee Tracker</text>
+  <circle cx="474" cy="186" r="54" fill="none" stroke="#d1fae5" stroke-width="16"/>
+  <circle cx="474" cy="186" r="54" fill="none" stroke="#10b981" stroke-width="16" stroke-dasharray="260 360"/>
+  <text x="448" y="192" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#065f46">78%</text>
+  <text x="390" y="274" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#334155">34 Active Learners · 12 RTO Slots</text>
+  <text x="390" y="298" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#10b981">Pending Reminders: 4 Sent</text>
+</svg>

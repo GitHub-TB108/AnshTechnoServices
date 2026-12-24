@@ -15,7 +15,7 @@ export default function Footer() {
               ATB <b>Software</b>
             </span>
           </Link>
-          <p>Websites, software and digital marketing for growing businesses in Pune and across India.</p>
+          <p>Websites, custom software and SEO-ready digital products for growing businesses in Pune and across India.</p>
           <address className="footer__addr">
             <Icon name="pin" size={18} />
             <span>{fullAddress}</span>
@@ -56,6 +56,9 @@ export default function Footer() {
             <li><Icon name="clock" size={18} /> {site.hours}</li>
             {site.phone && (
               <li><Icon name="call" size={18} /> <a href={`tel:${site.phone}`}>{site.phone}</a></li>
+            )}
+            {site.whatsapp && (
+              <li><Icon name="whatsapp" size={18} /> <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
             )}
             {site.email && (
               <li><Icon name="mail" size={18} /> <a href={`mailto:${site.email}`}>{site.email}</a></li>

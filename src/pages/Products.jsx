@@ -37,7 +37,7 @@ export default function Products() {
           <div className="grid grid--3" aria-live="polite">
             {shown.map((p) => (
               <article className="pcard pcard--pop" key={p.slug} id={p.slug}>
-                <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} />
+                <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} image={p.image} />
                 <div className="pcard__body">
                   <span className="tag">{p.category}</span>
                   <h2>{p.name}</h2>

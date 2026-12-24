@@ -35,7 +35,7 @@ export default function About() {
               digital tools as big brands, without enterprise price tags or jargon.
             </p>
             <p>
-              Today we design websites, build custom software and mobile apps, and run digital marketing for clients
+              Today we design SEO-ready websites, build custom software and mobile apps, and deliver practical business tools
               from our office at {fullAddress}. Whether you need a first website or a full ERP, you will work directly
               with the people building it.
             </p>

@@ -7,7 +7,7 @@ import InquiryForm from '../components/InquiryForm.jsx';
 import { FAQ } from '../components/Sections.jsx';
 import { site, fullAddress } from '../data/site.js';
 
-const mapQuery = encodeURIComponent('Ivy Estate, Wagholi, Pune, Maharashtra 412207');
+const mapQuery = encodeURIComponent('Wagholi, Pune, Maharashtra');
 
 export default function Contact() {
   const { hash } = useLocation();
@@ -70,7 +70,7 @@ export default function Contact() {
             )}
             <div className="map">
               <iframe
-                title="Map showing ATB Software at Ivy Estate, Wagholi, Pune"
+                title="Map showing Wagholi, Pune"
                 src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

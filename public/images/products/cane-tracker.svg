@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#06281e"/>
+  <!-- Map Grid & Roads -->
+  <g stroke="#0d4433" stroke-width="1.5">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640M120 0v360M240 0v360M360 0v360M480 0v360M600 0v360"/>
+  </g>
+  <path d="M230 320 C290 280, 320 220, 390 210 S470 120, 560 90" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round"/>
+  <path d="M250 110 C320 130, 390 170, 520 240" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+  <!-- GPS Vehicle Pins -->
+  <circle cx="348" cy="222" r="14" fill="#10b981" fill-opacity="0.28"/><circle cx="348" cy="222" r="7" fill="#34d399" stroke="#fff" stroke-width="2"/>
+  <rect x="360" y="206" width="92" height="22" rx="6" fill="#0f172a" stroke="#10b981"/>
+  <text x="368" y="221" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#fff">MH-12-TR-4412</text>
+
+  <circle cx="496" cy="126" r="14" fill="#f59e0b" fill-opacity="0.28"/><circle cx="496" cy="126" r="7" fill="#fbbf24" stroke="#fff" stroke-width="2"/>
+  <rect x="506" y="106" width="110" height="22" rx="6" fill="#0f172a" stroke="#fbbf24"/>
+  <text x="514" y="121" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#fef3c7">Weighbridge Gate 2</text>
+
+  <!-- Top Bar -->
+  <rect width="640" height="40" fill="#041e16"/>
+  <text x="18" y="25" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#fff">CaneTracker <tspan fill="#34d399">Fleet</tspan> · Live Dispatch</text>
+  <rect x="498" y="10" width="124" height="20" rx="10" fill="#065f46"/>
+  <text x="512" y="23.5" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#6ee7b7">● 28 Trucks Active</text>
+
+  <!-- Left Fleet List -->
+  <rect x="16" y="54" width="214" height="290" rx="12" fill="#0f172a" fill-opacity="0.94" stroke="#1e3a2f"/>
+  <text x="30" y="76" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#fff">Active Cane Trips</text>
+  <g font-family="Inter, sans-serif">
+    <rect x="28" y="90" width="190" height="58" rx="8" fill="#064e3b" stroke="#10b981"/>
+    <text x="38" y="108" font-size="10.5" font-weight="700" fill="#fff">MH-12-TR-4412 · 18.4 MT</text>
+    <text x="38" y="124" font-size="9.5" fill="#a7f3d0">Zone B → Mill Gate · 42 km/h</text>
+    <text x="38" y="139" font-size="9" font-weight="600" fill="#34d399">ETA 14 mins · GPS Live</text>
+
+    <rect x="28" y="158" width="190" height="58" rx="8" fill="#1e293b"/>
+    <text x="38" y="176" font-size="10.5" font-weight="700" fill="#e2e8f0">MH-14-CT-9021 · 21.0 MT</text>
+    <text x="38" y="192" font-size="9.5" fill="#94a3b8">Harvest Plot 12 → Weighbridge</text>
+    <text x="38" y="207" font-size="9" font-weight="600" fill="#fbbf24">At Weighbridge · Slip #892</text>
+
+    <rect x="28" y="226" width="190" height="58" rx="8" fill="#1e293b"/>
+    <text x="38" y="244" font-size="10.5" font-weight="700" fill="#e2e8f0">MH-12-AB-1180 · 16.8 MT</text>
+    <text x="38" y="260" font-size="9.5" fill="#94a3b8">Wagholi Yard → Cane Crusher</text>
+    <text x="38" y="275" font-size="9" font-weight="600" fill="#34d399">Unloaded · Fuel 78%</text>
+
+    <rect x="28" y="294" width="190" height="38" rx="8" fill="#111827"/>
+    <text x="38" y="317" font-size="10" font-weight="700" fill="#6ee7b7">Today's Tonnage: 1,420 MT</text>
+  </g>
+</svg>

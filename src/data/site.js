@@ -8,8 +8,8 @@ export const site = {
   url: 'https://atbsoftware.in',
   tagline: 'Websites, software & growth for ambitious businesses',
   // Leave phone / email empty until you want them shown publicly.
-  phone: '',
-  whatsapp: '', // digits only with country code, e.g. 919876543210
+  phone: '+91 918 514 1477',
+  whatsapp: '919185141477', // digits only with country code, e.g. 919876543210
   email: 'support@atbsoftware.in',
   address: {
     line1: 'Ivy Estate, Wagholi',
@@ -71,11 +71,11 @@ export const services = [
   {
     slug: 'digital-marketing',
     icon: 'chart',
-    title: 'Digital Marketing & SEO',
-    short: 'Local and national search visibility, ads and social that you can measure.',
+    title: 'SEO & Search Visibility',
+    short: 'Technical and local SEO that helps customers find your business on Google.',
     long:
-      'Technical SEO, Google Business Profile, content, paid campaigns and monthly reporting so you always know what your marketing spend is returning.',
-    points: ['Technical & local SEO', 'Google & Meta ads', 'Content & social', 'Monthly reporting'],
+      'Technical SEO, Google Business Profile optimization, structured data and Core Web Vitals tuning so your website ranks well and brings in organic enquiries.',
+    points: ['Technical & on-page SEO', 'Google Business Profile', 'Core Web Vitals & speed', 'Schema & sitemap setup'],
     size: 'wide',
   },
   {
@@ -90,7 +90,7 @@ export const services = [
   },
 ];
 
-export const productCategories = ['All', 'Retail', 'Education', 'Hospitality', 'Trade'];
+export const productCategories = ['All', 'Retail', 'Trade', 'Logistics', 'Education', 'Hospitality'];
 
 export const products = [
   {
@@ -102,7 +102,32 @@ export const products = [
     blurb: 'Retail billing with GST invoices, barcode scanning, stock alerts and daily sales reports.',
     features: ['GST & thermal billing', 'Barcode & batch tracking', 'Multi-branch reports'],
     status: 'Live Demo',
-    url: 'https://atbill-pos-v1.vercel.app/',
+    url: 'https://bill-pos.atbsoftware.in',
+    image: '/images/products/atb-bill.svg',
+  },
+  {
+    slug: 'atb-erp',
+    name: 'ATB ERP',
+    category: 'Trade',
+    hue: 260,
+    icon: 'layers',
+    blurb: 'All-in-one ERP for accounting, inventory, procurement, HR and multi-branch operations.',
+    features: ['Accounts, GST & ledger', 'Inventory & purchase orders', 'Role-based analytics'],
+    status: 'Live Demo',
+    url: 'https://erp-all.abtsoftware.in',
+    image: '/images/products/atb-erp.svg',
+  },
+  {
+    slug: 'cane-tracker',
+    name: 'CaneTracker Fleet',
+    category: 'Logistics',
+    hue: 145,
+    icon: 'truck',
+    blurb: 'Real-time cane & fleet tracking for sugar mills, transporters, weighbridge trips and dispatch.',
+    features: ['Live GPS vehicle tracking', 'Trip, tonnage & weighbridge logs', 'Driver & fuel monitoring'],
+    status: 'Live Demo',
+    url: 'https://canefleettrack.abtsoftware.in',
+    image: '/images/products/cane-tracker.svg',
   },
   {
     slug: 'atb-ecommerce-lite',
@@ -113,7 +138,8 @@ export const products = [
     blurb: 'Online stores with secure payments, inventory sync and shipping built in.',
     features: ['UPI, card & wallet checkout', 'GST invoices', 'Courier integrations & inventory'],
     status: 'Live Demo',
-    url: 'https://atb-ecommerce-lite.vercel.app/',
+    url: 'https://ecom-lite.atbsoftware.in',
+    image: '/images/products/atb-ecommerce-lite.svg',
   },
   {
     slug: 'atb-campus',
@@ -123,6 +149,7 @@ export const products = [
     icon: 'cap',
     blurb: 'Admissions, attendance, fees, timetables and parent communication for schools and colleges.',
     features: ['Fee & receipt automation', 'Attendance & results', 'Parent app & SMS'],
+    image: '/images/products/atb-campus.svg',
   },
   {
     slug: 'atb-drive',
@@ -132,6 +159,7 @@ export const products = [
     icon: 'wheel',
     blurb: 'Driving-school manager for learner batches, instructor slots, licence tracking and payments.',
     features: ['Batch scheduling', 'Licence & test tracking', 'Payment reminders'],
+    image: '/images/products/atb-drive.svg',
   },
   {
     slug: 'atb-stay',
@@ -141,6 +169,7 @@ export const products = [
     icon: 'bed',
     blurb: 'Hotel and restaurant suite: bookings, room status, table orders, kitchen tickets and billing.',
     features: ['Room & table management', 'KOT & kitchen display', 'Online booking widget'],
+    image: '/images/products/atb-stay.svg',
   },
   {
     slug: 'atb-jewel',
@@ -150,6 +179,7 @@ export const products = [
     icon: 'gem',
     blurb: 'Jewellery shop software with live rate, making charges, old-gold exchange and hallmark records.',
     features: ['Live metal rates', 'Old-gold exchange', 'Hallmark & tag printing'],
+    image: '/images/products/atb-jewel.svg',
   },
   {
     slug: 'atb-mill',
@@ -159,6 +189,7 @@ export const products = [
     icon: 'factory',
     blurb: 'Purchase, production, stock and dispatch for mills, wholesalers and distributors.',
     features: ['Purchase & sales ledger', 'Production & yield', 'Party-wise outstanding'],
+    image: '/images/products/atb-mill.svg',
   },
 ];
 
@@ -174,7 +205,7 @@ export const stats = [
   { value: 24, suffix: 'h', label: 'Reply to every inquiry' },
   { value: 6, suffix: '', label: 'Core services under one roof' },
   { value: 100, suffix: '%', label: 'Source-code ownership is yours' },
-  { value: 7, suffix: '', label: 'Industry software products in progress' },
+  { value: 9, suffix: '', label: 'Industry software products' },
 ];
 
 export const whyUs = [
@@ -219,27 +250,27 @@ export const faqs = [
 // Per-route SEO metadata. Used for prerendering <head>, the sitemap and client-side title updates.
 export const routes = {
   '/': {
-    title: 'ATB Software – Website, Software & Digital Marketing Company in Wagholi, Pune',
+    title: 'ATB Software – Website, Software & SEO Company in Wagholi, Pune',
     description:
-      'ATB Software builds fast websites, e-commerce stores, custom software, mobile apps and SEO campaigns for businesses in Wagholi, Pune and across India. Get a free quote in 24 hours.',
+      'ATB Software builds fast, SEO-ready websites, e-commerce stores, custom software and mobile apps for businesses in Wagholi, Pune and across India. Get a free quote in 24 hours.',
     priority: '1.0',
   },
   '/services': {
     title: 'IT Services in Pune – Web Design, E-commerce, Apps & SEO | ATB Software',
     description:
-      'Website design, e-commerce development, custom software, mobile apps, digital marketing and branding from a Pune-based team. See how we can grow your business online.',
+      'Website design, e-commerce development, custom software, mobile apps and SEO services from a Pune-based team. See how we can grow your business online.',
     priority: '0.9',
   },
   '/products': {
-    title: 'Business Software Coming Soon – Billing, School, Hotel & Jewellery | ATB Software',
+    title: 'Business Software & Live Demos – POS, ERP, Fleet & More | ATB Software',
     description:
-      'Work in progress: business software for retail billing, school and college management, hotels and restaurants, jewellery and mills from ATB Software. Ask to be notified at launch.',
+      'Explore live demos and upcoming business software from ATB Software: ATBBill POS, ATB ERP, CaneTracker Fleet, E-commerce Lite, school, hotel, jewellery and trade systems.',
     priority: '0.9',
   },
   '/about': {
     title: 'About ATB Software – Software Company in Wagholi, Pune',
     description:
-      'Meet ATB Software, a Pune software and digital marketing studio focused on honest pricing, fast delivery and long-term support for growing businesses.',
+      'Meet ATB Software, a Pune software and web studio focused on honest pricing, fast delivery and long-term support for growing businesses.',
     priority: '0.7',
   },
   '/contact': {

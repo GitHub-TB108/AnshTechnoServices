@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#faf5ff"/>
+  <rect width="640" height="42" fill="#4c1d95"/>
+  <text x="20" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#e9d5ff">ATBMill &amp; Trade · Production &amp; Dispatch</text>
+  <rect x="20" y="60" width="360" height="280" rx="12" fill="#fff" stroke="#e9d5ff"/>
+  <text x="38" y="86" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#4c1d95">Monthly Mill Yield &amp; Dispatch (MT)</text>
+  <path d="M44 276 L104 232 L164 244 L224 176 L284 192 L348 134" fill="none" stroke="#9333ea" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="348" cy="134" r="6" fill="#9333ea"/>
+  <text x="44" y="314" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#64748b">Recovery Rate: 11.4% · Zero Dispatch Backlog</text>
+
+  <rect x="396" y="60" width="224" height="132" rx="12" fill="#fff" stroke="#e9d5ff"/>
+  <text x="414" y="86" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#7e22ce">PARTY OUTSTANDING</text>
+  <text x="414" y="118" font-family="Inter, sans-serif" font-size="22" font-weight="800" fill="#0f172a">₹6.84L</text>
+  <text x="414" y="148" font-family="Inter, sans-serif" font-size="10" fill="#64748b">14 Wholesalers · Due in 7d</text>
+
+  <rect x="396" y="208" width="224" height="132" rx="12" fill="#fff" stroke="#e9d5ff"/>
+  <text x="414" y="234" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#10b981">DISPATCHED TODAY</text>
+  <text x="414" y="266" font-family="Inter, sans-serif" font-size="22" font-weight="800" fill="#0f172a">380 Bags</text>
+  <text x="414" y="296" font-family="Inter, sans-serif" font-size="10" fill="#10b981">E-Way Bills Generated ✓</text>
+</svg>

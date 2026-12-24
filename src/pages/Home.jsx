@@ -155,15 +155,15 @@ export default function Home() {
       <section className="section" aria-labelledby="products-h">
         <div className="container">
           <SectionHead
-            eyebrow="Work in progress"
-            title={<span id="products-h">Industry software, coming soon</span>}
-            text="We are building software for billing, education, hospitality and trade. These products are a work in progress, so tell us what you need and we will keep you posted."
+            eyebrow="Our products"
+            title={<span id="products-h">Business software &amp; live demos</span>}
+            text="Explore our live demos for billing, ERP and fleet tracking, along with upcoming industry software for education, hospitality and trade."
           />
           <div className="grid grid--3">
             {products.slice(0, 3).map((p, i) => (
               <Reveal key={p.slug} delay={i * 80}>
                 <article className="pcard">
-                  <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} />
+                  <ProductArt hue={p.hue} icon={p.icon} status={p.status || 'Work in progress'} image={p.image} />
                   <div className="pcard__body">
                     <span className="tag">{p.category}</span>
                     <h3>{p.name}</h3>

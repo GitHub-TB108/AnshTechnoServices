@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#fff7ed"/>
+  <rect width="640" height="42" fill="#7c2d12"/>
+  <text x="20" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#fff">ATBStay · Hotel &amp; Restaurant Suite</text>
+  <g font-family="Inter, sans-serif">
+    <rect x="20" y="60" width="142" height="106" rx="10" fill="#fff" stroke="#fed7aa"/><text x="34" y="84" font-size="10" font-weight="700" fill="#ea580c">ROOM 101 · OCCUPIED</text><text x="34" y="110" font-size="15" font-weight="800" fill="#0f172a">Deluxe AC</text><text x="34" y="134" font-size="10" fill="#64748b">Check-out Tomorrow</text>
+    <rect x="174" y="60" width="142" height="106" rx="10" fill="#fff" stroke="#bbf7d0"/><text x="188" y="84" font-size="10" font-weight="700" fill="#16a34a">ROOM 102 · AVAILABLE</text><text x="188" y="110" font-size="15" font-weight="800" fill="#0f172a">Suite King</text><text x="188" y="134" font-size="10" fill="#16a34a">Ready for Check-in</text>
+    <rect x="328" y="60" width="142" height="106" rx="10" fill="#fff" stroke="#fed7aa"/><text x="342" y="84" font-size="10" font-weight="700" fill="#ea580c">ROOM 103 · OCCUPIED</text><text x="342" y="110" font-size="15" font-weight="800" fill="#0f172a">Executive</text><text x="342" y="134" font-size="10" fill="#64748b">2 Nights · Paid</text>
+    <rect x="482" y="60" width="138" height="106" rx="10" fill="#fff" stroke="#bbf7d0"/><text x="496" y="84" font-size="10" font-weight="700" fill="#16a34a">ROOM 104 · CLEAN</text><text x="496" y="110" font-size="15" font-weight="800" fill="#0f172a">Twin Bed</text><text x="496" y="134" font-size="10" fill="#16a34a">₹2,400 / night</text>
+  </g>
+  <rect x="20" y="184" width="600" height="156" rx="12" fill="#fff" stroke="#fed7aa"/>
+  <text x="38" y="210" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#7c2d12">Live Kitchen Order Tickets (KOT)</text>
+  <g font-family="Inter, sans-serif" font-size="10.5">
+    <rect x="38" y="226" width="564" height="34" rx="6" fill="#ffedd5"/><text x="52" y="247" font-weight="700" fill="#7c2d12">Table 04 · Paneer Tikka, Butter Naan × 3</text><text x="480" y="247" font-weight="700" fill="#ea580c">Preparing (6m)</text>
+    <rect x="38" y="270" width="564" height="34" rx="6" fill="#f0fdf4"/><text x="52" y="291" font-weight="700" fill="#0f172a">Room 101 · Masala Tea × 2, Veg Sandwich</text><text x="480" y="291" font-weight="700" fill="#16a34a">Served · ₹340</text>
+  </g>
+</svg>

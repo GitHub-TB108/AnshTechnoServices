@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#fefce8"/>
+  <rect width="640" height="42" fill="#713f12"/>
+  <text x="20" y="26" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#fde047">ATBJewel · Gold &amp; Hallmark Billing</text>
+  <g font-family="Inter, sans-serif">
+    <rect x="20" y="60" width="190" height="82" rx="10" fill="#fff" stroke="#fde68a"/><text x="34" y="82" font-size="9.5" font-weight="700" fill="#a16207">24K GOLD (10G)</text><text x="34" y="112" font-size="18" font-weight="800" fill="#713f12">₹78,450</text>
+    <rect x="225" y="60" width="190" height="82" rx="10" fill="#fff" stroke="#fde68a"/><text x="239" y="82" font-size="9.5" font-weight="700" fill="#a16207">22K HALLMARK (10G)</text><text x="239" y="112" font-size="18" font-weight="800" fill="#ca8a04">₹71,900</text>
+    <rect x="430" y="60" width="190" height="82" rx="10" fill="#fff" stroke="#fde68a"/><text x="444" y="82" font-size="9.5" font-weight="700" fill="#a16207">SILVER (1KG)</text><text x="444" y="112" font-size="18" font-weight="800" fill="#16a34a">₹92,300</text>
+  </g>
+  <rect x="20" y="160" width="600" height="180" rx="12" fill="#fff" stroke="#fde68a"/>
+  <text x="38" y="186" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#713f12">Invoice Estimate &amp; Old-Gold Exchange</text>
+  <g font-family="Inter, sans-serif" font-size="10.5">
+    <rect x="38" y="204" width="564" height="36" rx="6" fill="#fef9c3"/><text x="52" y="226" font-weight="700" fill="#713f12">22K Gold Necklace · HUID #9A7B21 · Net 18.40g</text><text x="498" y="226" font-weight="800" fill="#713f12">₹1,45,200</text>
+    <rect x="38" y="250" width="564" height="36" rx="6" fill="#f0fdf4"/><text x="52" y="272" font-weight="600" fill="#166534">Less: Old Gold Exchange (8.10g @ 91.6%)</text><text x="498" y="272" font-weight="700" fill="#16a34a">- ₹53,400</text>
+    <text x="52" y="314" font-size="12" font-weight="800" fill="#0f172a">Net Payable (incl. 3% GST)</text><text x="498" y="314" font-size="14" font-weight="800" fill="#b45309">₹94,554</text>
+  </g>
+</svg>
