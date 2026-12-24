@@ -114,7 +114,7 @@ export const products = [
     blurb: 'All-in-one ERP for accounting, inventory, procurement, HR and multi-branch operations.',
     features: ['Accounts, GST & ledger', 'Inventory & purchase orders', 'Role-based analytics'],
     status: 'Live Demo',
-    url: 'https://erp-all.abtsoftware.in',
+    url: 'https://erp-all.atbsoftware.in',
     image: '/images/products/atb-erp.svg',
   },
   {
@@ -126,7 +126,7 @@ export const products = [
     blurb: 'Real-time cane & fleet tracking for sugar mills, transporters, weighbridge trips and dispatch.',
     features: ['Live GPS vehicle tracking', 'Trip, tonnage & weighbridge logs', 'Driver & fuel monitoring'],
     status: 'Live Demo',
-    url: 'https://canefleettrack.abtsoftware.in',
+    url: 'https://canefleettrack.atbsoftware.in',
     image: '/images/products/cane-tracker.svg',
   },
   {
