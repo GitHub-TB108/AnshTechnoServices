@@ -90,7 +90,7 @@ export const services = [
   },
 ];
 
-export const productCategories = ['All', 'Retail', 'Trade', 'Logistics', 'Education', 'Hospitality'];
+export const productCategories = ['All', 'Retail', 'Trade', 'Logistics', 'Healthcare', 'Education', 'Hospitality'];
 
 export const products = [
   {
@@ -140,6 +140,18 @@ export const products = [
     status: 'Live Demo',
     url: 'https://ecom-lite.atbsoftware.in',
     image: '/images/products/atb-ecommerce-lite.svg',
+  },
+  {
+    slug: 'atb-care',
+    name: 'ATBCare',
+    category: 'Healthcare',
+    hue: 195,
+    icon: 'heart',
+    blurb: 'Hospital & clinic appointment booking, OPD queue, doctor schedules and patient records.',
+    features: ['Online appointment booking', 'Doctor OPD & slot management', 'Patient history & billing'],
+    status: 'Live Demo',
+    url: 'https://care.atbsoftware.in',
+    image: '/images/products/atb-care.svg',
   },
   {
     slug: 'atb-campus',
@@ -205,7 +217,7 @@ export const stats = [
   { value: 24, suffix: 'h', label: 'Reply to every inquiry' },
   { value: 6, suffix: '', label: 'Core services under one roof' },
   { value: 100, suffix: '%', label: 'Source-code ownership is yours' },
-  { value: 9, suffix: '', label: 'Industry software products' },
+  { value: 10, suffix: '', label: 'Industry software products' },
 ];
 
 export const whyUs = [
