@@ -9,7 +9,6 @@ import Products from './pages/Products.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Review from './pages/Review.jsx';
-import Admin from './pages/Admin.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { routes, notFoundMeta } from './data/site.js';
 
@@ -21,7 +20,6 @@ const pages = {
   '/contact': Contact,
   '/review': Review,
   '/reviews': Review,
-  '/admin': Admin,
 };
 
 // Scroll to top on navigation, or to the #anchor when there is one.
@@ -42,15 +40,12 @@ function ScrollManager() {
 
 export default function App() {
   const { pathname } = useLocation();
-  const isAdmin = pathname === '/admin';
-  const meta = isAdmin
-    ? { title: 'Admin – App & Credentials Manager | ATB Software', description: 'Internal application and credentials manager.' }
-    : routes[pathname] || notFoundMeta;
+  const meta = routes[pathname] || notFoundMeta;
 
   return (
     <>
       <a href="#main" className="skip">Skip to content</a>
-      <Seo title={meta.title} description={meta.description} path={routes[pathname] ? pathname : pathname} noindex={isAdmin} />
+      <Seo title={meta.title} description={meta.description} path={routes[pathname] ? pathname : '/'} />
       <ScrollManager />
       <Header />
       <main id="main">

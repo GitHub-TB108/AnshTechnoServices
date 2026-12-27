@@ -22,7 +22,6 @@
     { "source": "/index", "destination": "/", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/reviews", "destination": "/review" },
-    { "source": "/admin", "destination": "/index.html" }
+    { "source": "/reviews", "destination": "/review" }
   ]
 }
